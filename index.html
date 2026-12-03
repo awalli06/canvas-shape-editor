@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawing App</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Shape Settings</h2>
+        <label>Shape:</label>
+        <select id="shapeSelect">
+            <option value="circle">Circle</option>
+            <option value="rectangle">Rectangle</option>
+            <option value="triangle">Triangle</option>
+        </select>
+        <label>Color:</label>
+        <input type="color" id="colorPicker" value="#000000">
+        <label>Size:</label>
+        <input type="range" id="sizePicker" min="10" max="200" value="50">
+        <span id="sizeValue">50</span>
+        <button id="clearCanvas">Clear</button>
+        <button id="undo">Undo</button>
+        <input type="button" id="moveMode" value="Move Mode">
+        <p>To draw a shape, choose the type of shape, the color you want and the prefered size, 
+           then click anywhere on the canvas to print your shape! If you wish to move the shape,
+           toggle the move button and drag any shape you want!</p>
+    </div>
+    <canvas id="myCanvas" width="1200" height="700" style="border: 1px solid black;"></canvas>
+    <script src="js/canvasscript.js"></script>
+</body>
+</html>

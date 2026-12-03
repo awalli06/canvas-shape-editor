@@ -1,0 +1,100 @@
+body {
+    display: flex;
+    font-family: Arial, sans-serif;
+    background: #e0e0e0; 
+}
+
+.sidebar {
+    width: 220px; 
+    padding: 20px;
+    background: #ffffff; 
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.sidebar h2 {
+    margin: 0 0 15px 0;
+    font-size: 1.5em;
+    color: #333333; 
+}
+
+.sidebar label {
+    font-size: 0.9em;
+    color: #555555; 
+    margin-bottom: 5px;
+}
+
+.sidebar select,
+.sidebar input[type="range"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc; 
+    border-radius: 5px; 
+    font-size: 0.9em;
+    background: #f9f9f9; 
+}
+
+.sidebar input[type="color"] {
+    width: 100%;
+    height: 40px;
+    padding: 5px;
+    border: 1px solid #cccccc; 
+    border-radius: 5px; 
+    font-size: 0.9em;
+    background: #f9f9f9; 
+}
+
+.sidebar select:hover,
+.sidebar input[type="color"]:hover,
+.sidebar input[type="range"]:hover {
+    border-color: #999999;
+}
+
+.sidebar input[type="range"] {
+    padding: 0; 
+}
+
+.sidebar button,
+.sidebar input[type="button"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px; 
+    background: #007bff;
+    color: white; 
+    font-size: 0.9em;
+    cursor: pointer;
+}
+
+.sidebar button:hover,
+.sidebar input[type="button"]:hover {
+    background: #0056b3;
+}
+
+.sidebar #sizeValue {
+    font-size: 0.9em;
+    color: #333333;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.sidebar input[type="button"].active {
+    background: #dc3545; 
+    color: white; 
+}
+
+.sidebar input[type="button"].active:hover {
+    background: #c82333; 
+}
+
+.sidebar p {
+    font-size: 0.9em;
+    color: #555555; 
+}
+
+
+canvas {
+    margin-left: 20px;
+    background: white;
+}
